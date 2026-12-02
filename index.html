@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Patrulla Patitas: una simulación educativa sobre ejemplos, patrones y predicciones, para 4.º grado.">
+  <title>Patrulla Patitas: ¡ayudemos a CODI!</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="juego.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#actividad">Ir a la actividad</a>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-icon" aria-hidden="true">✦</span><div><h1>Patrulla Patitas</h1><p>¡Ayudemos a CODI!</p></div></div>
+      <div class="tools"><button id="ayuda" class="quiet" type="button">Ayuda</button><button id="reiniciar" class="quiet" type="button">Reiniciar</button></div>
+    </header>
+    <nav aria-label="Recorrido de la misión"><ol id="pasos" class="steps"><li><span class="step-number">1</span> Archivo de ejemplos</li><li><span class="step-number">2</span> Nuevos casos</li><li><span class="step-number">3</span> Trampa del fondo</li></ol></nav>
+    <main id="actividad" tabindex="-1" aria-labelledby="titulo-paso"><div id="pantalla" class="screen"></div></main>
+    <footer><strong>Simulación educativa.</strong> CODI no analiza fotos reales ni piensa o siente como una persona.</footer>
+  </div>
+  <p id="anuncio" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+  <dialog id="dialogo" aria-labelledby="dialogo-titulo"><div id="dialogo-contenido"></div></dialog>
+  <noscript><div class="no-script">Para jugar, habilitá JavaScript en el navegador y volvé a abrir el archivo. No necesitás Internet.</div></noscript>
+</body>
+</html>
